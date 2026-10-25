@@ -1,0 +1,29 @@
+﻿# === Data files (heavy — never commit) ===
+*.laz
+*.las
+*.tif
+*.tiff
+*.e00
+*.asc
+
+# === Working directory ===
+02_working/*
+!02_working/.gitkeep
+
+# === Raw data ===
+00_raw/point_cloud/*
+!00_raw/point_cloud/.gitkeep
+
+# === Python ===
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+~$*
+
+# === QGIS ===
+*.qgs~
+*.qgz~

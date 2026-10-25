@@ -6,13 +6,15 @@
 *.e00
 *.asc
 
-# === Working directory ===
-02_working/*
-!02_working/.gitkeep
+# === Working directory (contents ignored, structure preserved) ===
+02_working/**
+!02_working/**/
+!02_working/**/.gitkeep
 
-# === Raw data ===
-00_raw/point_cloud/*
-!00_raw/point_cloud/.gitkeep
+# === Raw data (contents ignored, structure preserved) ===
+00_raw/point_cloud/**
+!00_raw/point_cloud/**/
+!00_raw/point_cloud/**/.gitkeep
 
 # === Python ===
 __pycache__/

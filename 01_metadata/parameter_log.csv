@@ -1,0 +1,13 @@
+﻿step,parameter,value,unit,reason,date,owner
+reproject,target_crs,EPSG:26915,-,UTM zone metric,,Mohammad
+outlier,mean_k,8,-,SOR default,,Mohammad
+outlier,multiplier,2.5,-,SOR default,,Mohammad
+smrf,scalar,1.2,-,tuning_1,,Mohammad
+smrf,slope,0.2,-,tuning_1,,Mohammad
+smrf,threshold,0.45,m,tuning_1,,Mohammad
+smrf,window,18.0,m,tuning_1,,Mohammad
+smrf,cell,1.0,m,internal SMRF grid,,Mohammad
+dtm,output_type,idw,-,interpolation,,Mohammad
+dtm,power,2.0,-,IDW power,,Mohammad
+dtm,radius_ratio,1.5,-,radius = 1.5*cell,,Mohammad
+dsm,output_type,max,-,upper surface,,Mohammad

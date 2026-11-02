@@ -40,6 +40,6 @@
 ## 4. معیارهای پذیرش (Gates)
 - **Gate 1:** تراکم کافی (پایان P1) - محاسبه Density/Spacing
 - **Gate 2:** Ground Classification معتبر (پایان P2) - تایید Class 2 یا SMRF + تعیین Cell Size ها
-- **Gate 3:** هم‌ترازی Grid (پایان P3) - `gdalinfo` ۹ رستر یکسان + Pilot Test
+- **Gate 3:** هم‌ترازی Grid (پایان P3) - `gdalinfo` ۹ رستر یکسان + Pilot Test (CRS: EPSG:26910)
 - **Gate 4:** Validation (پایان P4) - ۲۴ نقطه، MAE/RMSE، NoData%
 - **Gate 5:** Maps & Report (پایان P5) - ۹ نقشه، ۳ پروفایل، اسلاید

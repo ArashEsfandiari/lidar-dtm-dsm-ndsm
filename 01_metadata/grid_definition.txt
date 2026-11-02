@@ -1,7 +1,7 @@
 ﻿# Grid Definition — LOCKED after Gate 3
 # Do NOT edit without Arash approval
 
-CRS            = EPSG:26915
+CRS            = EPSG:26910
 NODATA         = -9999
 CELLSIZES      = 0.25, 0.50, 1.00     # pending Gate 2 decision
 XMIN_ALIGNED   = floor(XMIN/1.0)*1.0

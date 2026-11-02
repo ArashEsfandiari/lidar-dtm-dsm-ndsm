@@ -29,3 +29,14 @@ Thumbs.db
 # === QGIS ===
 *.qgs~
 *.qgz~
+
+# ArcGIS Project & Sidecar Files
+*.aprx
+*.gdb/
+*.atbx
+*.tbx
+P4-laser/
+*.ovr
+*.aux.xml
+*.xml
+*.tfw

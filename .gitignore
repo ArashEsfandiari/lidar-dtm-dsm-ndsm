@@ -43,3 +43,9 @@ P4-laser/
 
 P4-ArcGis/
 *.prj
+
+# ArcGIS Temp and Lock Files
+*.lock
+*.vat.*
+*.sr.lock
+*.aux.xml

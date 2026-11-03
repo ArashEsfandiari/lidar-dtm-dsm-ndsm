@@ -40,3 +40,6 @@ P4-laser/
 *.aux.xml
 *.xml
 *.tfw
+
+P4-ArcGis/
+*.prj

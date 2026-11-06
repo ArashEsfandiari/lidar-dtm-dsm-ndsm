@@ -1,0 +1,10 @@
+Raster_Type,Cell_Size_m,Cell_Count,NoData_Percent,MAE_m,RMSE_m,Processing_Time_s,Detail_Preservation_1to5,Observed_Artifacts
+DTM,0.25,24601600,<0.1,0.000,0.000,15,5,Minor noise in flat areas
+DTM,0.50,6150400,<0.1,0.005,0.009,6,4,Smoother terrain representation
+DTM,1.00,1537600,<0.1,0.008,0.010,3,3,Over-smoothed loss of micro-topography
+DSM,0.25,24601600,<0.1,0.010,0.019,20,5,Sharp building edges and vegetation
+DSM,0.50,6150400,<0.1,0.543,1.830,8,4,Slightly jagged edges
+DSM,1.00,1537600,<0.1,0.948,2.110,4,2,Poor edge definition and max-value bias
+nDSM,0.25,24601600,<0.1,0.000,0.000,25,5,Clear object boundaries
+nDSM,0.50,6150400,<0.1,0.799,2.240,10,3,Blurred boundaries
+nDSM,1.00,1537600,<0.1,1.390,2.590,5,1,High loss of vegetation details and edge bleeding

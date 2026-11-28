@@ -1,0 +1,197 @@
+{
+  "output": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\04_maps_figures\\final_maps\\revised_20261127_010157_621098",
+  "hillshade_folder": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\final_products\\map_hillshades_20261127_010157_621098",
+  "previous_maps": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\04_maps_figures\\final_maps\\20261126_234322_366778",
+  "revised": [
+    {
+      "name": "DTM_025cm",
+      "files": [
+        {
+          "name": "DTM_025cm.png",
+          "bytes": 2554496
+        },
+        {
+          "name": "DTM_025cm.pdf",
+          "bytes": 2093653
+        }
+      ],
+      "hillshade": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\final_products\\map_hillshades_20261127_010157_621098\\hillshade_DTM_025cm.tif",
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        2.39,
+        54.85
+      ]
+    },
+    {
+      "name": "DSM_025cm",
+      "files": [
+        {
+          "name": "DSM_025cm.png",
+          "bytes": 4218210
+        },
+        {
+          "name": "DSM_025cm.pdf",
+          "bytes": 3598442
+        }
+      ],
+      "hillshade": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\final_products\\map_hillshades_20261127_010157_621098\\hillshade_DSM_025cm.tif",
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        2.43,
+        85.29
+      ]
+    },
+    {
+      "name": "nDSM_025cm",
+      "files": [
+        {
+          "name": "nDSM_025cm.png",
+          "bytes": 2403491
+        },
+        {
+          "name": "nDSM_025cm.pdf",
+          "bytes": 1959404
+        }
+      ],
+      "hillshade": null,
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        -12.0,
+        58.0
+      ]
+    },
+    {
+      "name": "DTM_050cm",
+      "files": [
+        {
+          "name": "DTM_050cm.png",
+          "bytes": 2331028
+        },
+        {
+          "name": "DTM_050cm.pdf",
+          "bytes": 1881363
+        }
+      ],
+      "hillshade": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\final_products\\map_hillshades_20261127_010157_621098\\hillshade_DTM_050cm.tif",
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        2.39,
+        54.85
+      ]
+    },
+    {
+      "name": "DSM_050cm",
+      "files": [
+        {
+          "name": "DSM_050cm.png",
+          "bytes": 3958980
+        },
+        {
+          "name": "DSM_050cm.pdf",
+          "bytes": 3352552
+        }
+      ],
+      "hillshade": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\final_products\\map_hillshades_20261127_010157_621098\\hillshade_DSM_050cm.tif",
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        2.43,
+        85.29
+      ]
+    },
+    {
+      "name": "nDSM_050cm",
+      "files": [
+        {
+          "name": "nDSM_050cm.png",
+          "bytes": 2294724
+        },
+        {
+          "name": "nDSM_050cm.pdf",
+          "bytes": 1833682
+        }
+      ],
+      "hillshade": null,
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        -12.0,
+        58.0
+      ]
+    },
+    {
+      "name": "DTM_100cm",
+      "files": [
+        {
+          "name": "DTM_100cm.png",
+          "bytes": 1552429
+        },
+        {
+          "name": "DTM_100cm.pdf",
+          "bytes": 1213360
+        }
+      ],
+      "hillshade": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\final_products\\map_hillshades_20261127_010157_621098\\hillshade_DTM_100cm.tif",
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        2.39,
+        54.85
+      ]
+    },
+    {
+      "name": "DSM_100cm",
+      "files": [
+        {
+          "name": "DSM_100cm.png",
+          "bytes": 2488376
+        },
+        {
+          "name": "DSM_100cm.pdf",
+          "bytes": 2080309
+        }
+      ],
+      "hillshade": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\final_products\\map_hillshades_20261127_010157_621098\\hillshade_DSM_100cm.tif",
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        2.43,
+        85.29
+      ]
+    },
+    {
+      "name": "nDSM_100cm",
+      "files": [
+        {
+          "name": "nDSM_100cm.png",
+          "bytes": 1631767
+        },
+        {
+          "name": "nDSM_100cm.pdf",
+          "bytes": 1292166
+        }
+      ],
+      "hillshade": null,
+      "valid_pixels_without_shade": 0,
+      "range_m": [
+        -12.0,
+        58.0
+      ]
+    }
+  ],
+  "retained": [
+    "height_class_025cm",
+    "negative_artifacts_025cm",
+    "height_class_050cm",
+    "negative_artifacts_050cm",
+    "height_class_100cm",
+    "negative_artifacts_100cm",
+    "hillshade_DTM_100cm"
+  ],
+  "errors": [],
+  "shade_weight": 0.4,
+  "azimuth": 315,
+  "altitude": 45,
+  "z_factor": 1,
+  "ndsm_zero_centered": true,
+  "source_rasters_changed": false,
+  "preview": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\04_maps_figures\\final_maps\\revised_20261127_010157_621098\\review_contact_sheet.jpg",
+  "map_count": 16,
+  "status": "pass"
+}

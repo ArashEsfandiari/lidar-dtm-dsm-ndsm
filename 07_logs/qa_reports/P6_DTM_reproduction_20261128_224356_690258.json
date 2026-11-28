@@ -1,0 +1,45 @@
+{
+  "original": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\rasters\\DTM_100cm.tif",
+  "reproduced": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\02_working\\DTM_100cm_reproduced.tif",
+  "tolerance_m": 0.01,
+  "same_crs": true,
+  "same_dimensions": true,
+  "same_geotransform": true,
+  "same_data_type": true,
+  "original_shape": [
+    1239,
+    1240
+  ],
+  "reproduced_shape": [
+    1239,
+    1240
+  ],
+  "original_geotransform": [
+    530181.008248822,
+    1.0,
+    0.0,
+    5024596.804478203,
+    0.0,
+    -1.0
+  ],
+  "reproduced_geotransform": [
+    530181.008248822,
+    1.0,
+    0.0,
+    5024596.804478203,
+    0.0,
+    -1.0
+  ],
+  "original_nodata": "-3.4028234663852886e+38",
+  "reproduced_nodata": "-3.4028234663852886e+38",
+  "scope": "Rasterization repeat using existing LAS dataset; not independent accuracy or full LAZ-to-raster reconstruction",
+  "pass": true,
+  "valid_cells_compared": 998112,
+  "mask_mismatch_cells": 0,
+  "cells_above_tolerance": 0,
+  "exact_equal_cells": 998112,
+  "max_abs_difference_m": 0.0,
+  "mae_m": 0.0,
+  "rmse_m": 0.0,
+  "bias_reproduced_minus_original_m": 0.0
+}

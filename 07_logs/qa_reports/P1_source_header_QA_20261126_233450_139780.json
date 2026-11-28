@@ -1,0 +1,120 @@
+{
+  "created": "2026-11-26T23:34:50.099940",
+  "note": "Embedded CRS records and external PRJ are recorded separately. Header bounds do not establish the official tile polygon.",
+  "files": [
+    {
+      "file": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\00_raw\\point_cloud\\USGS_LPC_OR_OLCMetro_2019_A19_w2057n2776.laz",
+      "bytes": 66556493,
+      "version": [
+        1,
+        4
+      ],
+      "point_format": 6,
+      "point_count": 9528105,
+      "global_encoding": 17,
+      "scales_xyz": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "offsets_xyz": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_xyz": [
+        -2056999.99,
+        2776000.0100000002,
+        -243.29,
+        -2056000.01,
+        2776999.99,
+        149.56
+      ],
+      "projection_records": [
+        {
+          "id": 2112,
+          "extended": false,
+          "user_id": "LASF_Projection",
+          "text": "COMPD_CS[\"NAD83(2011) / Conus Albers + NAVD88 height - Geoid12B (m)\",PROJCS[\"NAD83(2011) / Conus Albers\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83 (National Spatial Reference System 2011)\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"standard_parallel_1\",29.5],PARAMETER[\"standard_parallel_2\",45.5],PARAMETER[\"latitude_of_center\",23],PARAMETER[\"longitude_of_center\",-96],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"meter\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"X\",EAST],AXIS[\"Y\",NORTH],AUTHORITY[\"EPSG\",\"6350\"]],VERT_CS[\"NAVD88 height - Geoid12B (m)\",VERT_DATUM[\"North American Vertical Datum 1988\",2005,AUTHORITY[\"EPSG\",\"5103\"]],UNIT[\"meter\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Up\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]"
+        }
+      ],
+      "sidecar_prj": null
+    },
+    {
+      "file": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\00_raw\\USGS_LPC_OR_OLCMetro_2019_A19_w2057n2776.las",
+      "bytes": 285844529,
+      "version": [
+        1,
+        4
+      ],
+      "point_format": 6,
+      "point_count": 9528105,
+      "global_encoding": 17,
+      "scales_xyz": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "offsets_xyz": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "bounds_xyz": [
+        -2056999.99,
+        2776000.0100000002,
+        -243.29,
+        -2056000.01,
+        2776999.99,
+        149.56
+      ],
+      "projection_records": [
+        {
+          "id": 2112,
+          "extended": false,
+          "user_id": "LASF_Projection",
+          "text": "COMPD_CS[\"NAD83(2011) / Conus Albers + NAVD88 height - Geoid12B (m)\",PROJCS[\"NAD83(2011) / Conus Albers\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83 (National Spatial Reference System 2011)\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"standard_parallel_1\",29.5],PARAMETER[\"standard_parallel_2\",45.5],PARAMETER[\"latitude_of_center\",23],PARAMETER[\"longitude_of_center\",-96],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"meter\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"X\",EAST],AXIS[\"Y\",NORTH],AUTHORITY[\"EPSG\",\"6350\"]],VERT_CS[\"NAVD88 height - Geoid12B (m)\",VERT_DATUM[\"North American Vertical Datum 1988\",2005,AUTHORITY[\"EPSG\",\"5103\"]],UNIT[\"meter\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Up\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]"
+        }
+      ],
+      "sidecar_prj": "PROJCS[\"WGS_1984_Web_Mercator_Auxiliary_Sphere\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Mercator_Auxiliary_Sphere\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",0.0],PARAMETER[\"Standard_Parallel_1\",0.0],PARAMETER[\"Auxiliary_Sphere_Type\",0.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",3857]]"
+    },
+    {
+      "file": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\02_working\\portland_utm.las",
+      "bytes": 285847516,
+      "version": [
+        1,
+        4
+      ],
+      "point_format": 6,
+      "point_count": 9528105,
+      "global_encoding": 17,
+      "scales_xyz": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "offsets_xyz": [
+        531040.548248822,
+        5024046.744478203,
+        26.26
+      ],
+      "bounds_xyz": [
+        530181.008248822,
+        5023357.804478203,
+        -243.29000000000002,
+        531421.338248822,
+        5024597.024478204,
+        149.56
+      ],
+      "projection_records": [
+        {
+          "id": 2112,
+          "extended": false,
+          "user_id": "LASF_Projection",
+          "text": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+        }
+      ],
+      "sidecar_prj": null
+    }
+  ]
+}

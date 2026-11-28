@@ -1,0 +1,34 @@
+# Project 04 — Common comparison grid, v2 (draft pending final pixel QA)
+# Source: P3_common_grid_20261126_231612_768466.json
+# Horizontal CRS verified on original rasters in P3_raster_QA_20261126_204828_043033.json
+CRS = EPSG:26910
+NODATA = -3.4028234663852886e+38
+DATA_TYPE = Float32 (verified on originals)
+CELLSIZES_M = 0.25, 0.50, 1.00
+XMIN_FINAL = 530181.008248822
+YMIN_FINAL = 5023357.804478203
+XMAX_FINAL = 531421.008248822
+YMAX_FINAL = 5024596.804478203
+UPPER_LEFT = 530181.008248822, 5024596.804478203
+WIDTH_M = 1240
+HEIGHT_M = 1239
+RECTANGLE_AREA_M2 = 1536360
+DIMENSIONS_025CM = 4960, 4956
+DIMENSIONS_050CM = 2480, 2478
+DIMENSIONS_100CM = 1240, 1239
+ALIGNMENT_METHOD = GDAL Translate srcWin; no resampling
+REFERENCE_RASTER = DTM_100cm.tif
+ORIGINAL_RASTERS = 03_outputs/rasters/
+COMPARISON_RASTERS = 03_outputs/rasters_common_extent/
+# Processing methods reported in the transfer document; history verification pending.
+DTM_METHOD = Binning; Average; Ground Class 2
+DSM_METHOD = Binning; Maximum; First Return
+NDSM_METHOD = DSM - DTM; original signed values retained
+VOID_FILL_METHOD = NOT_VERIFIED
+VERTICAL_DATUM = NAVD88 (reported; verification pending)
+VERTICAL_UNIT = NOT_VERIFIED
+AOI_POLYGON = NOT_VERIFIED
+GEOMETRY_STATUS = PASS per common-grid report
+FINAL_PIXEL_QA = PENDING
+# NoData convention differs from initial SOP (-9999); actual metadata sentinel retained.
+# Bounds represent the common raster rectangle, not the actual polygon study area.

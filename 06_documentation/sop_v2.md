@@ -1,0 +1,9 @@
+# SOP v2 — As-executed workflow (review draft)
+1. Preserve original LAZ and raster products. Source embedded WKT EPSG:6350 + NAVD88/GEOID12B (m); conflicting EPSG:3857 sidecar is not authoritative. 9,528,105 points; nominal density 9.528 points/m².
+2. Convert LAZ to LAS and reproject in QGIS to EPSG:26910, as reported. Exact geographic transformation unknown. Count and Z extrema preserved in headers; vertical CRS not encoded in target.
+3. Use existing Ground Class 2; no SMRF per P2 report. Reported ArcGIS methods: DTM Binning Average Ground Class 2; DSM Binning Maximum First Return. Void fill and SOR execution unverified; initial IDW/radius plan superseded.
+4. Produce nine Float32 rasters at 0.25, 0.50, 1.00 m; signed nDSM = DSM − DTM. Preserve actual NoData sentinel -3.4028234663852886e+38, a documented SOP deviation. Crop by GDAL Translate srcWin without resampling; keep originals.
+5. Compare 24 points (8 per class). DTM: ground vs DTM 0.25; DSM: all 24 vs mixed z_ref (ground DTM 0.25, others DSM 0.25); nDSM: building/vegetation vs nDSM 0.25. All 216 samples rechecked. Relative residuals, not independent accuracy.
+6. Infer nominal 1 km tile in EPSG:6350 from header; project to EPSG:26910. Report NoData in rectangle and inferred AOI separately (pixel-center method).
+7. Height classes: 1=[0,0.5], 2=(0.5,2], 3=(2,5], 4=(5,15], 5=>15, 6=negative diagnostic, 255=NoData. Artifact classes: 0 not below -0.5, 1 below -0.5, 2 below -1, 3 below -5; highest severity overrides. Hillshade DTM 1 m. Preserve signed originals.
+8. Export consistent maps from common-grid rasters. Preserve profile figures; line geometries and sample tables need verification. Record gaps: official tile polygon, independent accuracy, processing times, exact ArcGIS settings, spatial causes of artifacts, independent reproduction.

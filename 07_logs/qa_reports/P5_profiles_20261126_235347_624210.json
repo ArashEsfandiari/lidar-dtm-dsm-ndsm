@@ -1,0 +1,55 @@
+{
+  "output": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\04_maps_figures\\profiles\\numeric_20261126_235347_624210",
+  "features": [
+    {
+      "source_fid": 1,
+      "attributes": {
+        "Shape_Length": 8.013321996343732,
+        "Profil_ID": "P1",
+        "Feature_Type": "Street"
+      },
+      "parts": [
+        {
+          "part": 0,
+          "length_m": 8.013321996343732,
+          "samples": 34,
+          "missing_values": 0
+        }
+      ]
+    },
+    {
+      "source_fid": 2,
+      "attributes": {
+        "Shape_Length": 15.72740858270418,
+        "Profil_ID": "P2",
+        "Feature_Type": "Building"
+      },
+      "parts": [
+        {
+          "part": 0,
+          "length_m": 15.72740858270418,
+          "samples": 64,
+          "missing_values": 0
+        }
+      ]
+    },
+    {
+      "source_fid": 3,
+      "attributes": {
+        "Shape_Length": 16.420666732322033,
+        "Profil_ID": "P3",
+        "Feature_Type": "Tree"
+      },
+      "parts": [
+        {
+          "part": 0,
+          "length_m": 16.420666732322033,
+          "samples": 67,
+          "missing_values": 0
+        }
+      ]
+    }
+  ],
+  "method": "0.25 m stations per part plus endpoint; containing pixel; no interpolation; missing values blank",
+  "note": "Confirm labels from source attributes/map; no independent accuracy test."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "checksum_files": 435,
+  "grid_qa": "D:\\LiDAR_Test\\07_logs\\qa_reports\\P3_final_QA_20261128_222520_253212.json",
+  "grid_pass": true,
+  "profile_stations": 165,
+  "profile_values_checked": 1485,
+  "profile_max_abs_difference_m": 0,
+  "errors": [],
+  "scope": "Recheck archived raster windows, nDSM and profile samples; not regeneration from source LAZ."
+}

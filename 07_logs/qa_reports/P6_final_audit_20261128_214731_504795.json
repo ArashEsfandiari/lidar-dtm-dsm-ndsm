@@ -1,0 +1,176 @@
+{
+  "root": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project",
+  "gdal_version": "GDAL 3.13.3 \"Iowa City\", released 2026/08/13",
+  "missing_or_empty": [],
+  "qgis_projects": [
+    {
+      "project": "P4_LiDAR_QGis.qgz",
+      "layers": [
+        {
+          "name": "DSM_025cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/DSM_025cm.tif"
+        },
+        {
+          "name": "DSM_050cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/DSM_050cm.tif"
+        },
+        {
+          "name": "DSM_100cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/DSM_100cm.tif"
+        },
+        {
+          "name": "DTM_025cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/DTM_025cm.tif"
+        },
+        {
+          "name": "DTM_050cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/DTM_050cm.tif"
+        },
+        {
+          "name": "DTM_100cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/DTM_100cm.tif"
+        },
+        {
+          "name": "control_points",
+          "valid": true,
+          "provider": "ogr",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/validation/control_points.shp"
+        },
+        {
+          "name": "control_points_sampled.shp",
+          "valid": true,
+          "provider": "ogr",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/validation/control_points_sampled.shp"
+        },
+        {
+          "name": "height_control_points",
+          "valid": true,
+          "provider": "ogr",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/tables/height_control_points.csv"
+        },
+        {
+          "name": "hillshade_dsm_025cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/hillshade/hillshade_dsm_025cm.tif"
+        },
+        {
+          "name": "nDSM_025cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/nDSM_025cm.tif"
+        },
+        {
+          "name": "nDSM_050cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/nDSM_050cm.tif"
+        },
+        {
+          "name": "nDSM_100cm",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/s5/Laser_scanner/lidar_project/03_outputs/rasters/nDSM_100cm.tif"
+        }
+      ],
+      "read_ok": true,
+      "invalid_layers": 0
+    },
+    {
+      "project": "qa17.qgz",
+      "layers": [
+        {
+          "name": "B04_2017_Aligned",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/WGS/GeoLab/Project_2/geoai-step-02/data/Intermediate/Copernicus Data Space (Sentinel-2 L2A)-20260919T161922Z-1-001/2017/R10m/B04_2017_Aligned.tif"
+        },
+        {
+          "name": "LST_2017",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/WGS/GeoLab/Project_2/geoai-step-02/data/processed/LST_2017.tif"
+        },
+        {
+          "name": "NDVI_2017",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/WGS/GeoLab/Project_2/geoai-step-02/data/processed/NDVI_2017.tif"
+        },
+        {
+          "name": "ST_B10_Aligned_2017",
+          "valid": true,
+          "provider": "gdal",
+          "source": "C:/Users/OS/Desktop/University/WGS/GeoLab/Project_2/geoai-step-02/data/Intermediate/USGS Earth Explorer (Landsat Collection 2 Level-2)-20260919T152806Z-1-001/2017/ST_B10_Aligned_2017.tif"
+        },
+        {
+          "name": "tehran_boundary",
+          "valid": true,
+          "provider": "ogr",
+          "source": "C:/Users/OS/Desktop/University/WGS/GeoLab/Project_2/geoai-step-02/data/raw/tehran_boundary.geojson"
+        }
+      ],
+      "read_ok": true,
+      "invalid_layers": 0
+    }
+  ],
+  "arcgis_projects": [
+    "P4-ArcGis\\P4-ArcGis.aprx",
+    "P4-laser\\P4-laser.aprx",
+    "P4_Atena\\LiDAR_Analysis_backup.aprx",
+    "P4_Atena\\LiDAR_Analysis_fromBackups.aprx",
+    "P4_LiDAR\\P4_LiDAR.aprx"
+  ],
+  "delivery_script": {
+    "syntax_ok": true,
+    "mentions_new_validation": true,
+    "mentions_revised_maps": true
+  },
+  "metadata_evidence": [
+    {
+      "path": "01_metadata\\environment.md",
+      "bytes": 696
+    },
+    {
+      "path": "01_metadata\\environment_v2.md",
+      "bytes": 176
+    },
+    {
+      "path": "01_metadata\\grid_definition.txt",
+      "bytes": 583
+    },
+    {
+      "path": "01_metadata\\grid_definition_v2.txt",
+      "bytes": 1467
+    },
+    {
+      "path": "01_metadata\\grid_definition_v3.txt",
+      "bytes": 1545
+    },
+    {
+      "path": "01_metadata\\parameter_log.csv",
+      "bytes": 584
+    },
+    {
+      "path": "01_metadata\\parameter_log_v2.csv",
+      "bytes": 667
+    }
+  ],
+  "limitations": [
+    "ArcGIS layer validity and geoprocessing settings require ArcGIS Pro or arcpy; file presence does not confirm them.",
+    "No regeneration or independent accuracy test is performed here."
+  ],
+  "status": "completed"
+}

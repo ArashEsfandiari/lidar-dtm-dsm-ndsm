@@ -1,0 +1,3796 @@
+{
+  "status": "completed",
+  "source": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\00_raw\\USGS_LPC_OR_OLCMetro_2019_A19_w2057n2776.las",
+  "radius_m": 0.5,
+  "limitations": [
+    "Same source used to build rasters; not independent accuracy.",
+    "Raw nearest/median references may mix returns or classes.",
+    "Class-aware ground uses class 2; surface uses first returns excluding noise, water and withheld.",
+    "nDSM candidate references require local ground and surface support; roof/vegetation candidates need manual edge review.",
+    "No ground borrowing beyond 0.5 m; missing reference remains missing.",
+    "Raw Z unchanged; horizontal coordinates transformed only."
+  ],
+  "raw_sha256": "70cfd8f7bcceb1194a82f25c922718c353015eb9d73aac78163aa7c6e98c423f",
+  "source_wkt": "COMPD_CS[\"NAD83(2011) / Conus Albers + NAVD88 height - Geoid12B (m)\",PROJCS[\"NAD83(2011) / Conus Albers\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83 (National Spatial Reference System 2011)\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"standard_parallel_1\",29.5],PARAMETER[\"standard_parallel_2\",45.5],PARAMETER[\"latitude_of_center\",23],PARAMETER[\"longitude_of_center\",-96],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"meter\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"X\",EAST],AXIS[\"Y\",NORTH],AUTHORITY[\"EPSG\",\"6350\"]],VERT_CS[\"NAVD88 height - Geoid12B (m)\",VERT_DATUM[\"North American Vertical Datum 1988\",2005,AUTHORITY[\"EPSG\",\"5103\"]],UNIT[\"meter\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Up\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+  "point_count": 9528105,
+  "class_counts": {
+    "1": 7642171,
+    "2": 1547817,
+    "7": 39322,
+    "9": 175415,
+    "17": 98921,
+    "18": 15004,
+    "20": 9455
+  },
+  "flags": {
+    "withheld": 63781
+  },
+  "output": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\03_outputs\\validation\\pointcloud_check_20261128_214258_018796",
+  "controls": [
+    {
+      "ID": "B1",
+      "class": "building",
+      "x": 531184.1387703298,
+      "y": 5023829.461973516,
+      "references": {
+        "raw": {
+          "count": 7,
+          "nearest": 24.2,
+          "nearest_distance_m": 0.06078783171683371,
+          "median5": 24.2,
+          "fifth_distance_m": 0.3281545959453717,
+          "indices": [
+            6773002,
+            6854368,
+            6901932,
+            6719666,
+            6773084
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 7,
+          "nearest": 24.2,
+          "nearest_distance_m": 0.06078783171683371,
+          "median5": 24.2,
+          "fifth_distance_m": 0.3281545959453717,
+          "indices": [
+            6773002,
+            6854368,
+            6901932,
+            6719666,
+            6773084
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 12.381403923034668,
+        "DTM_050cm": 12.370634078979492,
+        "DTM_100cm": 12.361211776733398,
+        "DSM_025cm": 24.200000762939453,
+        "DSM_050cm": 24.229999542236328,
+        "DSM_100cm": 24.229999542236328,
+        "nDSM_025cm": 11.818596839904785,
+        "nDSM_050cm": 11.859365463256836,
+        "nDSM_100cm": 11.86878776550293
+      }
+    },
+    {
+      "ID": "B2",
+      "class": "building",
+      "x": 531287.7775735253,
+      "y": 5024074.034398996,
+      "references": {
+        "raw": {
+          "count": 8,
+          "nearest": 19.94,
+          "nearest_distance_m": 0.11582713370028556,
+          "median5": 19.95,
+          "fifth_distance_m": 0.3090921061151288,
+          "indices": [
+            6983120,
+            7015010,
+            6992728,
+            7014951,
+            6997113
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 8,
+          "nearest": 19.94,
+          "nearest_distance_m": 0.11582713370028556,
+          "median5": 19.95,
+          "fifth_distance_m": 0.3090921061151288,
+          "indices": [
+            6983120,
+            7015010,
+            6992728,
+            7014951,
+            6997113
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 14.698400497436523,
+        "DTM_050cm": 14.688750267028809,
+        "DTM_100cm": 14.690000534057617,
+        "DSM_025cm": 19.950000762939453,
+        "DSM_050cm": 19.950000762939453,
+        "DSM_100cm": 19.950000762939453,
+        "nDSM_025cm": 5.25160026550293,
+        "nDSM_050cm": 5.2612504959106445,
+        "nDSM_100cm": 5.260000228881836
+      }
+    },
+    {
+      "ID": "B3",
+      "class": "building",
+      "x": 531182.5776669573,
+      "y": 5024015.325400852,
+      "references": {
+        "raw": {
+          "count": 7,
+          "nearest": 18.68,
+          "nearest_distance_m": 0.2591528197856384,
+          "median5": 18.67,
+          "fifth_distance_m": 0.4508814058059214,
+          "indices": [
+            6756363,
+            6812559,
+            6676946,
+            6756445,
+            6865479
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 7,
+          "nearest": 18.68,
+          "nearest_distance_m": 0.2591528197856384,
+          "median5": 18.67,
+          "fifth_distance_m": 0.4508814058059214,
+          "indices": [
+            6756363,
+            6812559,
+            6676946,
+            6756445,
+            6865479
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 14.71590805053711,
+        "DTM_050cm": 14.770859718322754,
+        "DTM_100cm": 14.747532844543457,
+        "DSM_025cm": 18.67166519165039,
+        "DSM_050cm": 18.670000076293945,
+        "DSM_100cm": 18.68000030517578,
+        "nDSM_025cm": 3.9557571411132812,
+        "nDSM_050cm": 3.8991403579711914,
+        "nDSM_100cm": 3.932467460632324
+      }
+    },
+    {
+      "ID": "B4",
+      "class": "building",
+      "x": 530403.8381878927,
+      "y": 5023759.554858983,
+      "references": {
+        "raw": {
+          "count": 7,
+          "nearest": 41.92,
+          "nearest_distance_m": 0.29591489768802454,
+          "median5": 41.92,
+          "fifth_distance_m": 0.4382779657626083,
+          "indices": [
+            2764897,
+            2764801,
+            2696733,
+            2830699,
+            2744849
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 7,
+          "nearest": 41.92,
+          "nearest_distance_m": 0.29591489768802454,
+          "median5": 41.92,
+          "fifth_distance_m": 0.4382779657626083,
+          "indices": [
+            2764897,
+            2764801,
+            2696733,
+            2830699,
+            2744849
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 35.686546325683594,
+        "DTM_050cm": 35.59630584716797,
+        "DTM_100cm": 35.590248107910156,
+        "DSM_025cm": 41.914634704589844,
+        "DSM_050cm": 41.921634674072266,
+        "DSM_100cm": 41.93000030517578,
+        "nDSM_025cm": 6.22808837890625,
+        "nDSM_050cm": 6.325328826904297,
+        "nDSM_100cm": 6.339752197265625
+      }
+    },
+    {
+      "ID": "B5",
+      "class": "building",
+      "x": 530546.1155298982,
+      "y": 5024105.684620281,
+      "references": {
+        "raw": {
+          "count": 6,
+          "nearest": 21.01,
+          "nearest_distance_m": 0.24095739216845682,
+          "median5": 21.03,
+          "fifth_distance_m": 0.4961433558973299,
+          "indices": [
+            6261267,
+            6147896,
+            6341925,
+            6230018,
+            6147988
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 6,
+          "nearest": 21.01,
+          "nearest_distance_m": 0.24095739216845682,
+          "median5": 21.03,
+          "fifth_distance_m": 0.4961433558973299,
+          "indices": [
+            6261267,
+            6147896,
+            6341925,
+            6230018,
+            6147988
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 15.398496627807617,
+        "DTM_050cm": 15.403036117553711,
+        "DTM_100cm": 15.388823509216309,
+        "DSM_025cm": 21.055635452270508,
+        "DSM_050cm": 21.1200008392334,
+        "DSM_100cm": 21.1200008392334,
+        "nDSM_025cm": 5.657138824462891,
+        "nDSM_050cm": 5.7169647216796875,
+        "nDSM_100cm": 5.73117733001709
+      }
+    },
+    {
+      "ID": "B6",
+      "class": "building",
+      "x": 530730.2678003315,
+      "y": 5023658.374818109,
+      "references": {
+        "raw": {
+          "count": 10,
+          "nearest": 27.47,
+          "nearest_distance_m": 0.06409090008657457,
+          "median5": 27.47,
+          "fifth_distance_m": 0.2660930810584933,
+          "indices": [
+            4766831,
+            4727824,
+            4727845,
+            4727803,
+            4777867
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 10,
+          "nearest": 27.47,
+          "nearest_distance_m": 0.06409090008657457,
+          "median5": 27.47,
+          "fifth_distance_m": 0.2660930810584933,
+          "indices": [
+            4766831,
+            4727824,
+            4727845,
+            4727803,
+            4777867
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 20.834871292114258,
+        "DTM_050cm": 20.836204528808594,
+        "DTM_100cm": 20.86687469482422,
+        "DSM_025cm": 27.46146011352539,
+        "DSM_050cm": 27.479999542236328,
+        "DSM_100cm": 27.670000076293945,
+        "nDSM_025cm": 6.626588821411133,
+        "nDSM_050cm": 6.643795013427734,
+        "nDSM_100cm": 6.803125381469727
+      }
+    },
+    {
+      "ID": "B7",
+      "class": "building",
+      "x": 530443.3137892047,
+      "y": 5024051.23053993,
+      "references": {
+        "raw": {
+          "count": 6,
+          "nearest": 17.8,
+          "nearest_distance_m": 0.1321145394485331,
+          "median5": 17.8,
+          "fifth_distance_m": 0.4783879440388013,
+          "indices": [
+            2460184,
+            2444876,
+            2481092,
+            2472177,
+            2472116
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 6,
+          "nearest": 17.8,
+          "nearest_distance_m": 0.1321145394485331,
+          "median5": 17.8,
+          "fifth_distance_m": 0.4783879440388013,
+          "indices": [
+            2460184,
+            2444876,
+            2481092,
+            2472177,
+            2472116
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 14.025625228881836,
+        "DTM_050cm": 14.05875015258789,
+        "DTM_100cm": 14.039999961853027,
+        "DSM_025cm": 17.846691131591797,
+        "DSM_050cm": 17.8799991607666,
+        "DSM_100cm": 18.079999923706055,
+        "nDSM_025cm": 3.821065902709961,
+        "nDSM_050cm": 3.821249008178711,
+        "nDSM_100cm": 4.039999961853027
+      }
+    },
+    {
+      "ID": "B8",
+      "class": "building",
+      "x": 530528.3893708255,
+      "y": 5023868.149873038,
+      "references": {
+        "raw": {
+          "count": 10,
+          "nearest": 41.93,
+          "nearest_distance_m": 0.19051463993942624,
+          "median5": 41.97,
+          "fifth_distance_m": 0.377960767809735,
+          "indices": [
+            5121193,
+            5253565,
+            5014392,
+            5186240,
+            5080340
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 10,
+          "nearest": 41.93,
+          "nearest_distance_m": 0.19051463993942624,
+          "median5": 41.97,
+          "fifth_distance_m": 0.377960767809735,
+          "indices": [
+            5121193,
+            5253565,
+            5014392,
+            5186240,
+            5080340
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 37.29523468017578,
+        "DTM_050cm": 37.26178741455078,
+        "DTM_100cm": 37.29999923706055,
+        "DSM_025cm": 41.9591064453125,
+        "DSM_050cm": 41.9900016784668,
+        "DSM_100cm": 42.04999923706055,
+        "nDSM_025cm": 4.663871765136719,
+        "nDSM_050cm": 4.728214263916016,
+        "nDSM_100cm": 4.75
+      }
+    },
+    {
+      "ID": "G1",
+      "class": "ground",
+      "x": 531240.6604582949,
+      "y": 5024037.430650077,
+      "references": {
+        "raw": {
+          "count": 5,
+          "nearest": 16.240000000000002,
+          "nearest_distance_m": 0.2627395988813302,
+          "median5": 16.25,
+          "fifth_distance_m": 0.49231841236248564,
+          "indices": [
+            6857445,
+            6857520,
+            6764843,
+            6675166,
+            6675249
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        "ground": {
+          "count": 1,
+          "nearest": 16.23,
+          "nearest_distance_m": 0.49231841236248564,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            6675249
+          ],
+          "classes": [
+            2
+          ]
+        },
+        "surface": {
+          "count": 5,
+          "nearest": 16.240000000000002,
+          "nearest_distance_m": 0.2627395988813302,
+          "median5": 16.25,
+          "fifth_distance_m": 0.49231841236248564,
+          "indices": [
+            6857445,
+            6857520,
+            6764843,
+            6675166,
+            6675249
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 16.2246150970459,
+        "DTM_050cm": 16.22594451904297,
+        "DTM_100cm": 16.229999542236328,
+        "DSM_025cm": 16.256202697753906,
+        "DSM_050cm": 16.25096321105957,
+        "DSM_100cm": 16.280000686645508,
+        "nDSM_025cm": 0.03158760070800781,
+        "nDSM_050cm": 0.025018692016601562,
+        "nDSM_100cm": 0.05000114440917969
+      }
+    },
+    {
+      "ID": "G2",
+      "class": "ground",
+      "x": 530636.6983633369,
+      "y": 5024093.502601437,
+      "references": {
+        "raw": {
+          "count": 6,
+          "nearest": 8.88,
+          "nearest_distance_m": 0.14367847406688747,
+          "median5": 8.89,
+          "fifth_distance_m": 0.43713100490368967,
+          "indices": [
+            5993846,
+            6044370,
+            6017496,
+            6078226,
+            5993792
+          ],
+          "classes": [
+            2,
+            2,
+            1,
+            2,
+            2
+          ]
+        },
+        "ground": {
+          "count": 4,
+          "nearest": 8.88,
+          "nearest_distance_m": 0.14367847406688747,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            5993846,
+            6044370,
+            6078226,
+            5993792
+          ],
+          "classes": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "surface": {
+          "count": 6,
+          "nearest": 8.88,
+          "nearest_distance_m": 0.14367847406688747,
+          "median5": 8.89,
+          "fifth_distance_m": 0.43713100490368967,
+          "indices": [
+            5993846,
+            6044370,
+            6017496,
+            6078226,
+            5993792
+          ],
+          "classes": [
+            2,
+            2,
+            1,
+            2,
+            2
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 8.891779899597168,
+        "DTM_050cm": 8.869999885559082,
+        "DTM_100cm": 8.893333435058594,
+        "DSM_025cm": 8.912009239196777,
+        "DSM_050cm": 8.912103652954102,
+        "DSM_100cm": 8.880000114440918,
+        "nDSM_025cm": 0.020229339599609375,
+        "nDSM_050cm": 0.04210376739501953,
+        "nDSM_100cm": -0.013333320617675781
+      }
+    },
+    {
+      "ID": "G3",
+      "class": "ground",
+      "x": 531254.5668433674,
+      "y": 5023774.043848179,
+      "references": {
+        "raw": {
+          "count": 5,
+          "nearest": 16.330000000000002,
+          "nearest_distance_m": 0.09779911802251309,
+          "median5": 16.330000000000002,
+          "fifth_distance_m": 0.4379110388826878,
+          "indices": [
+            1487803,
+            1621098,
+            1487716,
+            1589533,
+            1554596
+          ],
+          "classes": [
+            1,
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 1,
+          "nearest": 16.32,
+          "nearest_distance_m": 0.3686486032279191,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            1487716
+          ],
+          "classes": [
+            2
+          ]
+        },
+        "surface": {
+          "count": 5,
+          "nearest": 16.330000000000002,
+          "nearest_distance_m": 0.09779911802251309,
+          "median5": 16.330000000000002,
+          "fifth_distance_m": 0.4379110388826878,
+          "indices": [
+            1487803,
+            1621098,
+            1487716,
+            1589533,
+            1554596
+          ],
+          "classes": [
+            1,
+            1,
+            2,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 16.329999923706055,
+        "DTM_050cm": 16.324050903320312,
+        "DTM_100cm": 16.31333351135254,
+        "DSM_025cm": 16.338056564331055,
+        "DSM_050cm": 16.350000381469727,
+        "DSM_100cm": 16.350000381469727,
+        "nDSM_025cm": 0.008056640625,
+        "nDSM_050cm": 0.025949478149414062,
+        "nDSM_100cm": 0.0366668701171875
+      }
+    },
+    {
+      "ID": "G4",
+      "class": "ground",
+      "x": 530682.3596161377,
+      "y": 5023934.320818265,
+      "references": {
+        "raw": {
+          "count": 10,
+          "nearest": 14.780000000000001,
+          "nearest_distance_m": 0.03519363931604132,
+          "median5": 14.780000000000001,
+          "fifth_distance_m": 0.2837373498482202,
+          "indices": [
+            5091545,
+            5047810,
+            5223175,
+            5223198,
+            5171381
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        "ground": {
+          "count": 2,
+          "nearest": 14.71,
+          "nearest_distance_m": 0.2837373498482202,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            5171381,
+            5131467
+          ],
+          "classes": [
+            2,
+            2
+          ]
+        },
+        "surface": {
+          "count": 10,
+          "nearest": 14.780000000000001,
+          "nearest_distance_m": 0.03519363931604132,
+          "median5": 14.780000000000001,
+          "fifth_distance_m": 0.2837373498482202,
+          "indices": [
+            5091545,
+            5047810,
+            5223175,
+            5223198,
+            5171381
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 14.719411849975586,
+        "DTM_050cm": 14.710000038146973,
+        "DTM_100cm": 14.723333358764648,
+        "DSM_025cm": 14.779999732971191,
+        "DSM_050cm": 14.779999732971191,
+        "DSM_100cm": 14.789999961853027,
+        "nDSM_025cm": 0.06058788299560547,
+        "nDSM_050cm": 0.06999969482421875,
+        "nDSM_100cm": 0.0666666030883789
+      }
+    },
+    {
+      "ID": "G5",
+      "class": "ground",
+      "x": 530414.4175429672,
+      "y": 5023626.5595758855,
+      "references": {
+        "raw": {
+          "count": 5,
+          "nearest": 37.39,
+          "nearest_distance_m": 0.2937714712054446,
+          "median5": 37.39,
+          "fifth_distance_m": 0.49043479650700134,
+          "indices": [
+            2864786,
+            2664216,
+            2864692,
+            2864597,
+            2800604
+          ],
+          "classes": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ]
+        },
+        "ground": {
+          "count": 3,
+          "nearest": 37.39,
+          "nearest_distance_m": 0.2937714712054446,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            2864786,
+            2664216,
+            2864597
+          ],
+          "classes": [
+            2,
+            2,
+            2
+          ]
+        },
+        "surface": {
+          "count": 5,
+          "nearest": 37.39,
+          "nearest_distance_m": 0.2937714712054446,
+          "median5": 37.39,
+          "fifth_distance_m": 0.49043479650700134,
+          "indices": [
+            2864786,
+            2664216,
+            2864692,
+            2864597,
+            2800604
+          ],
+          "classes": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 37.36833190917969,
+        "DTM_050cm": 37.36973571777344,
+        "DTM_100cm": 37.375,
+        "DSM_025cm": 37.38459396362305,
+        "DSM_050cm": 37.38999938964844,
+        "DSM_100cm": 37.400001525878906,
+        "nDSM_025cm": 0.016262054443359375,
+        "nDSM_050cm": 0.020263671875,
+        "nDSM_100cm": 0.02500152587890625
+      }
+    },
+    {
+      "ID": "G6",
+      "class": "ground",
+      "x": 530590.4405993698,
+      "y": 5023609.254983663,
+      "references": {
+        "raw": {
+          "count": 8,
+          "nearest": 32.59,
+          "nearest_distance_m": 0.22958281582723858,
+          "median5": 32.56,
+          "fifth_distance_m": 0.4246892545534353,
+          "indices": [
+            2909099,
+            2984833,
+            3054673,
+            2945915,
+            2880373
+          ],
+          "classes": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ]
+        },
+        "ground": {
+          "count": 2,
+          "nearest": 32.55,
+          "nearest_distance_m": 0.28873397057328204,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            2984833,
+            2945915
+          ],
+          "classes": [
+            2,
+            2
+          ]
+        },
+        "surface": {
+          "count": 8,
+          "nearest": 32.59,
+          "nearest_distance_m": 0.22958281582723858,
+          "median5": 32.56,
+          "fifth_distance_m": 0.4246892545534353,
+          "indices": [
+            2909099,
+            2984833,
+            3054673,
+            2945915,
+            2880373
+          ],
+          "classes": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 32.55353546142578,
+        "DTM_050cm": 32.54999923706055,
+        "DTM_100cm": 32.54999923706055,
+        "DSM_025cm": 32.58824157714844,
+        "DSM_050cm": 32.59000015258789,
+        "DSM_100cm": 32.599998474121094,
+        "nDSM_025cm": 0.03470611572265625,
+        "nDSM_050cm": 0.04000091552734375,
+        "nDSM_100cm": 0.049999237060546875
+      }
+    },
+    {
+      "ID": "G7",
+      "class": "ground",
+      "x": 531032.8241264276,
+      "y": 5024134.626125052,
+      "references": {
+        "raw": {
+          "count": 8,
+          "nearest": 7.41,
+          "nearest_distance_m": 0.1816704564104408,
+          "median5": 7.43,
+          "fifth_distance_m": 0.4540150396724768,
+          "indices": [
+            4133894,
+            4190155,
+            4206811,
+            4223506,
+            4142888
+          ],
+          "classes": [
+            2,
+            1,
+            1,
+            2,
+            2
+          ]
+        },
+        "ground": {
+          "count": 4,
+          "nearest": 7.41,
+          "nearest_distance_m": 0.1816704564104408,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            4133894,
+            4223506,
+            4142888,
+            4142985
+          ],
+          "classes": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "surface": {
+          "count": 8,
+          "nearest": 7.41,
+          "nearest_distance_m": 0.1816704564104408,
+          "median5": 7.43,
+          "fifth_distance_m": 0.4540150396724768,
+          "indices": [
+            4133894,
+            4190155,
+            4206811,
+            4223506,
+            4142888
+          ],
+          "classes": [
+            2,
+            1,
+            1,
+            2,
+            2
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 7.409999847412109,
+        "DTM_050cm": 7.409999847412109,
+        "DTM_100cm": 7.426666736602783,
+        "DSM_025cm": 7.4632368087768555,
+        "DSM_050cm": 7.46999979019165,
+        "DSM_100cm": 7.480000019073486,
+        "nDSM_025cm": 0.053236961364746094,
+        "nDSM_050cm": 0.059999942779541016,
+        "nDSM_100cm": 0.053333282470703125
+      }
+    },
+    {
+      "ID": "G8",
+      "class": "ground",
+      "x": 530812.8854354282,
+      "y": 5023788.397594987,
+      "references": {
+        "raw": {
+          "count": 6,
+          "nearest": 15.93,
+          "nearest_distance_m": 0.15249296774317217,
+          "median5": 15.94,
+          "fifth_distance_m": 0.3127900838202381,
+          "indices": [
+            4820733,
+            4901857,
+            4869270,
+            4869385,
+            4942538
+          ],
+          "classes": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 3,
+          "nearest": 15.93,
+          "nearest_distance_m": 0.15249296774317217,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            4820733,
+            4869270,
+            4869153
+          ],
+          "classes": [
+            2,
+            2,
+            2
+          ]
+        },
+        "surface": {
+          "count": 6,
+          "nearest": 15.93,
+          "nearest_distance_m": 0.15249296774317217,
+          "median5": 15.94,
+          "fifth_distance_m": 0.3127900838202381,
+          "indices": [
+            4820733,
+            4901857,
+            4869270,
+            4869385,
+            4942538
+          ],
+          "classes": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 15.930000305175781,
+        "DTM_050cm": 15.930000305175781,
+        "DTM_100cm": 15.942000389099121,
+        "DSM_025cm": 15.941082000732422,
+        "DSM_050cm": 15.9399995803833,
+        "DSM_100cm": 15.949999809265137,
+        "nDSM_025cm": 0.011081695556640625,
+        "nDSM_050cm": 0.009999275207519531,
+        "nDSM_100cm": 0.007999420166015625
+      }
+    },
+    {
+      "ID": "V1",
+      "class": "vegetation",
+      "x": 531069.1331653366,
+      "y": 5024302.42526441,
+      "references": {
+        "raw": {
+          "count": 14,
+          "nearest": 40.46,
+          "nearest_distance_m": 0.13867111265541285,
+          "median5": 40.36,
+          "fifth_distance_m": 0.3326098492728363,
+          "indices": [
+            7536509,
+            7611792,
+            7641051,
+            7498130,
+            7480671
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 7,
+          "nearest": 40.36,
+          "nearest_distance_m": 0.23206529506490017,
+          "median5": 48.84,
+          "fifth_distance_m": 0.404273951735129,
+          "indices": [
+            7641051,
+            7480671,
+            7498300,
+            7480543,
+            7641055
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 9.378399848937988,
+        "DTM_050cm": 9.376153945922852,
+        "DTM_100cm": 9.371313095092773,
+        "DSM_025cm": 40.459999084472656,
+        "DSM_050cm": 49.060001373291016,
+        "DSM_100cm": 49.060001373291016,
+        "nDSM_025cm": 31.081600189208984,
+        "nDSM_050cm": 39.68384552001953,
+        "nDSM_100cm": 39.688690185546875
+      }
+    },
+    {
+      "ID": "V2",
+      "class": "vegetation",
+      "x": 531040.1526251308,
+      "y": 5024056.1963066505,
+      "references": {
+        "raw": {
+          "count": 21,
+          "nearest": 23.41,
+          "nearest_distance_m": 0.08954165450423555,
+          "median5": 38.11,
+          "fifth_distance_m": 0.22844684712844515,
+          "indices": [
+            4104319,
+            4091379,
+            4104326,
+            4112993,
+            4082134
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 7,
+          "nearest": 38.36,
+          "nearest_distance_m": 0.18819631140686408,
+          "median5": 38.17,
+          "fifth_distance_m": 0.2819798813076818,
+          "indices": [
+            4091379,
+            4112993,
+            4082134,
+            4091281,
+            4104226
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 7.207428455352783,
+        "DTM_050cm": 7.20418643951416,
+        "DTM_100cm": 7.203080177307129,
+        "DSM_025cm": 36.689998626708984,
+        "DSM_050cm": 38.16999816894531,
+        "DSM_100cm": 39.849998474121094,
+        "nDSM_025cm": 29.48257064819336,
+        "nDSM_050cm": 30.96581268310547,
+        "nDSM_100cm": 32.64691925048828
+      }
+    },
+    {
+      "ID": "V3",
+      "class": "vegetation",
+      "x": 531116.6670078429,
+      "y": 5023907.37981778,
+      "references": {
+        "raw": {
+          "count": 25,
+          "nearest": 31.07,
+          "nearest_distance_m": 0.03224795949078765,
+          "median5": 31.63,
+          "fifth_distance_m": 0.24629272582836126,
+          "indices": [
+            3779530,
+            3604286,
+            3571988,
+            3651580,
+            3779531
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 11,
+          "nearest": 33.01,
+          "nearest_distance_m": 0.18838095254071352,
+          "median5": 33.65,
+          "fifth_distance_m": 0.4236230104240645,
+          "indices": [
+            3651580,
+            3779531,
+            3651471,
+            3779532,
+            3604177
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 7.227226734161377,
+        "DTM_050cm": 7.27510929107666,
+        "DTM_100cm": 7.070266246795654,
+        "DSM_025cm": 31.6299991607666,
+        "DSM_050cm": 33.66999816894531,
+        "DSM_100cm": 34.08000183105469,
+        "nDSM_025cm": 24.402772903442383,
+        "nDSM_050cm": 26.39488983154297,
+        "nDSM_100cm": 27.009735107421875
+      }
+    },
+    {
+      "ID": "V4",
+      "class": "vegetation",
+      "x": 530588.8735530442,
+      "y": 5023500.682166597,
+      "references": {
+        "raw": {
+          "count": 10,
+          "nearest": 50.78,
+          "nearest_distance_m": 0.14760798920577908,
+          "median5": 50.6,
+          "fifth_distance_m": 0.25234905538887037,
+          "indices": [
+            491847,
+            512128,
+            417630,
+            452653,
+            512215
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 9,
+          "nearest": 50.78,
+          "nearest_distance_m": 0.14760798920577908,
+          "median5": 50.6,
+          "fifth_distance_m": 0.32111434452191073,
+          "indices": [
+            491847,
+            512128,
+            417630,
+            452653,
+            400972
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 21.437166213989258,
+        "DTM_050cm": 21.475454330444336,
+        "DTM_100cm": 21.774934768676758,
+        "DSM_025cm": 50.11190414428711,
+        "DSM_050cm": 50.45000076293945,
+        "DSM_100cm": 50.5,
+        "nDSM_025cm": 28.67473793029785,
+        "nDSM_050cm": 28.974546432495117,
+        "nDSM_100cm": 28.725065231323242
+      }
+    },
+    {
+      "ID": "V5",
+      "class": "vegetation",
+      "x": 530888.7403505149,
+      "y": 5023823.913458577,
+      "references": {
+        "raw": {
+          "count": 11,
+          "nearest": 7.67,
+          "nearest_distance_m": 0.08336246574794162,
+          "median5": 7.75,
+          "fifth_distance_m": 0.36452937085021925,
+          "indices": [
+            3533547,
+            3433618,
+            3544756,
+            3509064,
+            3460781
+          ],
+          "classes": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 2,
+          "nearest": 7.67,
+          "nearest_distance_m": 0.08336246574794162,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            3533547,
+            3433618
+          ],
+          "classes": [
+            2,
+            2
+          ]
+        },
+        "surface": {
+          "count": 11,
+          "nearest": 7.67,
+          "nearest_distance_m": 0.08336246574794162,
+          "median5": 7.75,
+          "fifth_distance_m": 0.36452937085021925,
+          "indices": [
+            3533547,
+            3433618,
+            3544756,
+            3509064,
+            3460781
+          ],
+          "classes": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 7.631999969482422,
+        "DTM_050cm": 7.670000076293945,
+        "DTM_100cm": 7.670000076293945,
+        "DSM_025cm": 7.9286394119262695,
+        "DSM_050cm": 8.050000190734863,
+        "DSM_100cm": 8.069999694824219,
+        "nDSM_025cm": 0.29663944244384766,
+        "nDSM_050cm": 0.38000011444091797,
+        "nDSM_100cm": 0.39999961853027344
+      }
+    },
+    {
+      "ID": "V6",
+      "class": "vegetation",
+      "x": 530509.1353953534,
+      "y": 5023989.669666302,
+      "references": {
+        "raw": {
+          "count": 14,
+          "nearest": 63.25,
+          "nearest_distance_m": 0.038058799894810785,
+          "median5": 61.56,
+          "fifth_distance_m": 0.19225539777348363,
+          "indices": [
+            5640036,
+            5674478,
+            5589095,
+            5674460,
+            5516696
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 2,
+          "nearest": 64.26,
+          "nearest_distance_m": 0.22764906332158885,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            5516695,
+            5640209
+          ],
+          "classes": [
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 17.906665802001953,
+        "DTM_050cm": 17.924999237060547,
+        "DTM_100cm": 17.950212478637695,
+        "DSM_025cm": 63.25,
+        "DSM_050cm": 63.25,
+        "DSM_100cm": 65.30000305175781,
+        "nDSM_025cm": 45.34333419799805,
+        "nDSM_050cm": 45.32500076293945,
+        "nDSM_100cm": 47.34979248046875
+      }
+    },
+    {
+      "ID": "V7",
+      "class": "vegetation",
+      "x": 530455.1515800904,
+      "y": 5024333.689533989,
+      "references": {
+        "raw": {
+          "count": 24,
+          "nearest": 29.580000000000002,
+          "nearest_distance_m": 0.11235891945596649,
+          "median5": 29.490000000000002,
+          "fifth_distance_m": 0.17200572797795274,
+          "indices": [
+            8158542,
+            8225945,
+            8188770,
+            8257767,
+            8293581
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ground": {
+          "count": 1,
+          "nearest": 11.47,
+          "nearest_distance_m": 0.3799615808499376,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            8225939
+          ],
+          "classes": [
+            2
+          ]
+        },
+        "surface": {
+          "count": 10,
+          "nearest": 29.580000000000002,
+          "nearest_distance_m": 0.11235891945596649,
+          "median5": 29.51,
+          "fifth_distance_m": 0.31975476668416475,
+          "indices": [
+            8158542,
+            8188770,
+            8257767,
+            8293469,
+            8293583
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 11.524666786193848,
+        "DTM_050cm": 11.470000267028809,
+        "DTM_100cm": 11.470000267028809,
+        "DSM_025cm": 29.579999923706055,
+        "DSM_050cm": 29.579999923706055,
+        "DSM_100cm": 31.670000076293945,
+        "nDSM_025cm": 18.05533218383789,
+        "nDSM_050cm": 18.110000610351562,
+        "nDSM_100cm": 20.200000762939453
+      }
+    },
+    {
+      "ID": "V8",
+      "class": "vegetation",
+      "x": 530958.640010207,
+      "y": 5024501.951883936,
+      "references": {
+        "raw": {
+          "count": 17,
+          "nearest": 34.34,
+          "nearest_distance_m": 0.04917412493100872,
+          "median5": 34.2,
+          "fifth_distance_m": 0.14772084889293416,
+          "indices": [
+            9014907,
+            9023937,
+            9017533,
+            9017532,
+            9023941
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            18,
+            1
+          ]
+        },
+        "ground": {
+          "count": 0,
+          "nearest": null,
+          "nearest_distance_m": null,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [],
+          "classes": []
+        },
+        "surface": {
+          "count": 4,
+          "nearest": 41.52,
+          "nearest_distance_m": 0.31026518642286527,
+          "median5": null,
+          "fifth_distance_m": null,
+          "indices": [
+            9014466,
+            9014904,
+            9014864,
+            9014444
+          ],
+          "classes": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "rasters": {
+        "DTM_025cm": 5.69948148727417,
+        "DTM_050cm": 5.787349700927734,
+        "DTM_100cm": 5.810279846191406,
+        "DSM_025cm": 41.27000045776367,
+        "DSM_050cm": 41.27000045776367,
+        "DSM_100cm": 44.20000076293945,
+        "nDSM_025cm": 35.570518493652344,
+        "nDSM_050cm": 35.48265075683594,
+        "nDSM_100cm": 38.38972091674805
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01823576450348008,
+      "RMSE_m": 0.027031356630212982,
+      "Bias_m": -0.015290713310242898,
+      "median_abs_m": 0.01358240127563537
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01823576450348008,
+      "RMSE_m": 0.027031356630212982,
+      "Bias_m": -0.015290713310242898,
+      "median_abs_m": 0.01358240127563537
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01823568820953425,
+      "RMSE_m": 0.025811290365950652,
+      "Bias_m": -0.0177907133102424,
+      "median_abs_m": 0.014999923706054297
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01823568820953425,
+      "RMSE_m": 0.025811290365950652,
+      "Bias_m": -0.0177907133102424,
+      "median_abs_m": 0.014999923706054297
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.007722573280334766,
+      "RMSE_m": 0.010236883411476024,
+      "Bias_m": 0.0009592866897583097,
+      "median_abs_m": 0.007398376464843537
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.007722573280334766,
+      "RMSE_m": 0.010236883411476024,
+      "Bias_m": 0.0009592866897583097,
+      "median_abs_m": 0.007398376464843537
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.020033769607545215,
+      "RMSE_m": 0.030090794718874457,
+      "Bias_m": -0.020033693313599832,
+      "median_abs_m": 0.012027797698975995
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.020033769607545215,
+      "RMSE_m": 0.030090794718874457,
+      "Bias_m": -0.020033693313599832,
+      "median_abs_m": 0.012027797698975995
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.022533693313599334,
+      "RMSE_m": 0.029420897220553632,
+      "Bias_m": -0.022533693313599334,
+      "median_abs_m": 0.02000013351440444
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.022533693313599334,
+      "RMSE_m": 0.029420897220553632,
+      "Bias_m": -0.022533693313599334,
+      "median_abs_m": 0.02000013351440444
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.004796504974365012,
+      "RMSE_m": 0.00824242202869234,
+      "Bias_m": -0.003783693313598624,
+      "median_abs_m": 0.0020258331298812493
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.004796504974365012,
+      "RMSE_m": 0.00824242202869234,
+      "Bias_m": -0.003783693313598624,
+      "median_abs_m": 0.0020258331298812493
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.022541863918305483,
+      "RMSE_m": 0.027416966010876363,
+      "Bias_m": -0.01204172372818113,
+      "median_abs_m": 0.015833244323731677
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.022541863918305483,
+      "RMSE_m": 0.027416966010876363,
+      "Bias_m": -0.01204172372818113,
+      "median_abs_m": 0.015833244323731677
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.015875179767609326,
+      "RMSE_m": 0.0230221025146835,
+      "Bias_m": -0.014541723728180633,
+      "median_abs_m": 0.012500381469727984
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.015875179767609326,
+      "RMSE_m": 0.0230221025146835,
+      "Bias_m": -0.014541723728180633,
+      "median_abs_m": 0.012500381469727984
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.00962520360946617,
+      "RMSE_m": 0.011438916391007886,
+      "Bias_m": 0.004208276271820077,
+      "median_abs_m": 0.012666873931884481
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.00962520360946617,
+      "RMSE_m": 0.011438916391007886,
+      "Bias_m": 0.004208276271820077,
+      "median_abs_m": 0.012666873931884481
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DTM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01596900463104256,
+      "RMSE_m": 0.02329515203471328,
+      "Bias_m": 0.014177823066710227,
+      "median_abs_m": 0.0095692825317375
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.019209318161010458,
+      "RMSE_m": 0.025935115620527444,
+      "Bias_m": 0.013649320602416637,
+      "median_abs_m": 0.009270324707030042
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 2.712091813087463,
+      "RMSE_m": 5.3057765141857365,
+      "Bias_m": 2.5450676012039173,
+      "median_abs_m": 0.40931928634643544
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.9157567119598388,
+      "RMSE_m": 3.0633576193895222,
+      "Bias_m": 0.8576315816243482,
+      "median_abs_m": 0.010541381835937003
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01302939891815158,
+      "RMSE_m": 0.01774984644557929,
+      "Bias_m": 0.011677823066710724,
+      "median_abs_m": 0.007129631042479545
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.012349004745483061,
+      "RMSE_m": 0.019558874700502063,
+      "Bias_m": 0.006149320602416797,
+      "median_abs_m": 0.006952590942383097
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 1.3795921182632438,
+      "RMSE_m": 2.6254918534425955,
+      "Bias_m": 0.9025676012039177,
+      "median_abs_m": 0.3333676338195808
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.4683235073089595,
+      "RMSE_m": 1.515905128861063,
+      "Bias_m": 0.30679824829101504,
+      "median_abs_m": 0.01645139694213782
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01596900463104256,
+      "RMSE_m": 0.02329515203471328,
+      "Bias_m": 0.014177823066710227,
+      "median_abs_m": 0.0095692825317375
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.019209318161010458,
+      "RMSE_m": 0.025935115620527444,
+      "Bias_m": 0.013649320602416637,
+      "median_abs_m": 0.009270324707030042
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.6670920228958142,
+      "RMSE_m": 0.8873523052397807,
+      "Bias_m": -0.5774323987960825,
+      "median_abs_m": 0.4633676338195807
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.23409011522928905,
+      "RMSE_m": 0.5127083017158078,
+      "Bias_m": -0.18320175170898523,
+      "median_abs_m": 0.022654571533202272
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.01302939891815158,
+      "RMSE_m": 0.01774984644557929,
+      "Bias_m": 0.011677823066710724,
+      "median_abs_m": 0.007129631042479545
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.012349004745483061,
+      "RMSE_m": 0.019558874700502063,
+      "Bias_m": 0.006149320602416797,
+      "median_abs_m": 0.006952590942383097
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 6,
+      "n_missing_reference": 2,
+      "n_missing_raster": 0,
+      "MAE_m": 2.102789719899496,
+      "RMSE_m": 3.577016270414548,
+      "Bias_m": -2.0199099413553885,
+      "median_abs_m": 0.9840486145019547
+    },
+    {
+      "model": "DSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 22,
+      "n_missing_reference": 2,
+      "n_missing_raster": 0,
+      "MAE_m": 0.5827166158502751,
+      "RMSE_m": 1.868103720668849,
+      "Bias_m": -0.5444019317626959,
+      "median_abs_m": 0.01645139694213782
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.016633455753325643,
+      "RMSE_m": 0.025619373089567778,
+      "Bias_m": 0.016633236408232444,
+      "median_abs_m": 0.010481395721434694
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.038954515457152894,
+      "RMSE_m": 0.053970942467209786,
+      "Bias_m": 0.03645453453063929,
+      "median_abs_m": 0.02000015258789034
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 4.199999709129333,
+      "RMSE_m": 6.584601032260982,
+      "Bias_m": 4.117499880790709,
+      "median_abs_m": 1.4899991798400878
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 1.4185292267799374,
+      "RMSE_m": 3.801777653017979,
+      "Bias_m": 1.3901958839098605,
+      "median_abs_m": 0.024999961853026775
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.014133560657500821,
+      "RMSE_m": 0.020583691601871654,
+      "Bias_m": 0.014133236408232941,
+      "median_abs_m": 0.010481796264647514
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.028954534530639453,
+      "RMSE_m": 0.044585198590453325,
+      "Bias_m": 0.028954534530639453,
+      "median_abs_m": 0.015000610351563637
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 2.5124996900558467,
+      "RMSE_m": 4.074567807593952,
+      "Bias_m": 2.4749998807907096,
+      "median_abs_m": 0.9950000953674305
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.8518625950813291,
+      "RMSE_m": 2.3526236663899516,
+      "Bias_m": 0.8393625505765273,
+      "median_abs_m": 0.029999847412108593
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.016633455753325643,
+      "RMSE_m": 0.025619373089567778,
+      "Bias_m": 0.016633236408232444,
+      "median_abs_m": 0.010481395721434694
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.038954515457152894,
+      "RMSE_m": 0.053970942467209786,
+      "Bias_m": 0.03645453453063929,
+      "median_abs_m": 0.02000015258789034
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 1.440000052452089,
+      "RMSE_m": 3.112427139440744,
+      "Bias_m": 0.9949998807907094,
+      "median_abs_m": 0.3549997138977057
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.49852934122085585,
+      "RMSE_m": 1.7972916581378395,
+      "Bias_m": 0.34936255057652704,
+      "median_abs_m": 0.031051597595214808
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.014133560657500821,
+      "RMSE_m": 0.020583691601871654,
+      "Bias_m": 0.014133236408232941,
+      "median_abs_m": 0.010481796264647514
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.028954534530639453,
+      "RMSE_m": 0.044585198590453325,
+      "Bias_m": 0.028954534530639453,
+      "median_abs_m": 0.015000610351563637
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 6,
+      "n_missing_reference": 2,
+      "n_missing_raster": 0,
+      "MAE_m": 0.12666678746541335,
+      "RMSE_m": 0.16643337300203323,
+      "Bias_m": 0.07666643142700084,
+      "median_abs_m": 0.10999958038330071
+    },
+    {
+      "model": "DSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 22,
+      "n_missing_reference": 2,
+      "n_missing_raster": 0,
+      "MAE_m": 0.0502138857408001,
+      "RMSE_m": 0.09182310865796964,
+      "Bias_m": 0.036577307094226554,
+      "median_abs_m": 0.020001029968261363
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.022500121593474143,
+      "RMSE_m": 0.030822200752275045,
+      "Bias_m": 0.022500121593474143,
+      "median_abs_m": 0.015000667572021342
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.09500012397766078,
+      "RMSE_m": 0.13509255309676016,
+      "Bias_m": 0.09500012397766078,
+      "median_abs_m": 0.07000019073486285
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 5.341250658035277,
+      "RMSE_m": 7.577287708217358,
+      "Bias_m": 5.271250658035277,
+      "median_abs_m": 2.5500009536743153
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 1.8195836345354708,
+      "RMSE_m": 4.375480507672396,
+      "Bias_m": 1.7962503012021374,
+      "median_abs_m": 0.09000042915344153
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.02250009298324529,
+      "RMSE_m": 0.02692573107411241,
+      "Bias_m": 0.02000012159347464,
+      "median_abs_m": 0.015000953674315198
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.08750012397766094,
+      "RMSE_m": 0.12942179179342,
+      "Bias_m": 0.08750012397766094,
+      "median_abs_m": 0.054999389648438424
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 3.653750658035278,
+      "RMSE_m": 5.04445940835905,
+      "Bias_m": 3.6287506580352775,
+      "median_abs_m": 2.315000953674316
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 1.2545836249987279,
+      "RMSE_m": 2.9134198528972233,
+      "Bias_m": 1.2454169678688043,
+      "median_abs_m": 0.06499962806701731
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.022500121593474143,
+      "RMSE_m": 0.030822200752275045,
+      "Bias_m": 0.022500121593474143,
+      "median_abs_m": 0.015000667572021342
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.09500012397766078,
+      "RMSE_m": 0.13509255309676016,
+      "Bias_m": 0.09500012397766078,
+      "median_abs_m": 0.07000019073486285
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 2.218750658035278,
+      "RMSE_m": 3.3897922830609932,
+      "Bias_m": 2.1487506580352775,
+      "median_abs_m": 1.280000152587892
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 24,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.7787503012021375,
+      "RMSE_m": 1.9587318795810447,
+      "Bias_m": 0.7554169678688041,
+      "median_abs_m": 0.09000042915344153
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.02250009298324529,
+      "RMSE_m": 0.02692573107411241,
+      "Bias_m": 0.02000012159347464,
+      "median_abs_m": 0.015000953674315198
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.08750012397766094,
+      "RMSE_m": 0.12942179179342,
+      "Bias_m": 0.08750012397766094,
+      "median_abs_m": 0.054999389648438424
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 6,
+      "n_missing_reference": 2,
+      "n_missing_raster": 0,
+      "MAE_m": 0.8183335749308261,
+      "RMSE_m": 1.142635636462688,
+      "Bias_m": 0.7850002415974924,
+      "median_abs_m": 0.37500076293945384
+    },
+    {
+      "model": "DSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 22,
+      "n_missing_reference": 2,
+      "n_missing_raster": 0,
+      "MAE_m": 0.2631819629669185,
+      "RMSE_m": 0.6020229966827041,
+      "Bias_m": 0.25318197337063814,
+      "median_abs_m": 0.044999246597289044
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.017380876541138512,
+      "RMSE_m": 0.022959401490325687,
+      "Bias_m": 0.013218536376951917,
+      "median_abs_m": 0.013671875
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 2,
+      "n_missing_reference": 6,
+      "n_missing_raster": 0,
+      "MAE_m": 0.17565362930297823,
+      "RMSE_m": 0.21328798482020844,
+      "Bias_m": 0.12098581314086942,
+      "median_abs_m": 0.17565362930297823
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 10,
+      "n_missing_reference": 14,
+      "n_missing_raster": 0,
+      "MAE_m": 0.04903542709350646,
+      "RMSE_m": 0.09757079576988326,
+      "Bias_m": 0.03477199172973542,
+      "median_abs_m": 0.018245697021484375
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "025cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 0,
+      "n_missing_reference": 24,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.02041700601577645,
+      "RMSE_m": 0.02820299015395992,
+      "Bias_m": 0.020416929721831067,
+      "median_abs_m": 0.01548408508300625
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 2,
+      "n_missing_reference": 6,
+      "n_missing_raster": 0,
+      "MAE_m": 0.19000036239624052,
+      "RMSE_m": 0.2687006577731838,
+      "Bias_m": 0.19000036239624052,
+      "median_abs_m": 0.19000036239624052
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 10,
+      "n_missing_reference": 14,
+      "n_missing_raster": 0,
+      "MAE_m": 0.05433367729186926,
+      "RMSE_m": 0.12278573052455166,
+      "Bias_m": 0.05433361625671296,
+      "median_abs_m": 0.01548408508300625
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "050cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 0,
+      "n_missing_reference": 24,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "ground",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_nearest",
+      "group": "all_applicable",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "ground",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "building",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "vegetation",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "raw_median5",
+      "group": "all_applicable",
+      "n_expected": 0,
+      "n_valid": 0,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 8,
+      "n_missing_reference": 0,
+      "n_missing_raster": 0,
+      "MAE_m": 0.022458524703978355,
+      "RMSE_m": 0.02768933294093979,
+      "Bias_m": 0.018291845321654066,
+      "median_abs_m": 0.019167423248291016
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 2,
+      "n_missing_reference": 6,
+      "n_missing_raster": 0,
+      "MAE_m": 1.2450001907348636,
+      "RMSE_m": 1.504676524026321,
+      "Bias_m": 1.2450001907348636,
+      "median_abs_m": 1.2450001907348636
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_nearest",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 10,
+      "n_missing_reference": 14,
+      "n_missing_raster": 0,
+      "MAE_m": 0.2669668579101554,
+      "RMSE_m": 0.6733673943087515,
+      "Bias_m": 0.26363351440429594,
+      "median_abs_m": 0.025834197998046093
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "ground",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "building",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "vegetation",
+      "n_expected": 8,
+      "n_valid": 0,
+      "n_missing_reference": 8,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    },
+    {
+      "model": "nDSM",
+      "resolution": "100cm",
+      "method": "class_aware_median5",
+      "group": "all_applicable",
+      "n_expected": 24,
+      "n_valid": 0,
+      "n_missing_reference": 24,
+      "n_missing_raster": 0,
+      "MAE_m": null,
+      "RMSE_m": null,
+      "Bias_m": null,
+      "median_abs_m": null
+    }
+  ],
+  "coverage": {
+    "not_applicable": 336,
+    "compared": 378,
+    "missing_reference": 144,
+    "candidate_review": 6
+  },
+  "primary_method": "class_aware_median5; raw_median5 and raw_nearest also recorded per original documents",
+  "ndsm_metrics_status": "provisional where local ground/surface reference exists; manual review required for non-ground points",
+  "notes": "Metrics include provisional nDSM candidates and must not be labeled independent accuracy."
+}

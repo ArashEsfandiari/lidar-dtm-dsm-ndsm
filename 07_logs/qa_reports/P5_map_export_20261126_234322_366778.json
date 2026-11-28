@@ -1,0 +1,30 @@
+{
+  "output": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\04_maps_figures\\final_maps\\20261126_234322_366778",
+  "maps": [
+    "DTM_025cm",
+    "DSM_025cm",
+    "nDSM_025cm",
+    "height_class_025cm",
+    "negative_artifacts_025cm",
+    "DTM_050cm",
+    "DSM_050cm",
+    "nDSM_050cm",
+    "height_class_050cm",
+    "negative_artifacts_050cm",
+    "DTM_100cm",
+    "DSM_100cm",
+    "nDSM_100cm",
+    "height_class_100cm",
+    "negative_artifacts_100cm",
+    "hillshade_DTM_100cm"
+  ],
+  "errors": [],
+  "profile_line_candidates": [
+    {
+      "gdb": "C:\\Users\\OS\\Desktop\\University\\s5\\Laser_scanner\\lidar_project\\P4_Atena\\LiDAR_Analysis.gdb",
+      "layer": "Profile_Lines",
+      "geometry": "Multi Line String",
+      "features": 3
+    }
+  ]
+}

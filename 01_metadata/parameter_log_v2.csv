@@ -1,0 +1,14 @@
+﻿parameter,value,evidence
+Source CRS,"EPSG:6350 + EPSG:5703 / GEOID12B, metre",Header verified
+Target CRS,EPSG:26910,Header and raster QA
+Geographic transformation,Unknown,Unverified
+Ground,Class 2; no SMRF,P2 report
+DTM,Binning Average; Ground Class 2,Reported method
+DSM,Binning Maximum; First Return,Reported method
+Void fill / SOR,Unknown,Unverified
+Cell size,0.25 / 0.50 / 1.00 m,Verified
+NoData,-3.4028234663852886e+38,Verified
+nDSM,DSM - DTM; signed,Pixel QA
+Common grid,GDAL Translate srcWin; no resampling,Verified
+AOI,Inferred nominal 1 km source tile,Not official
+Validation,Internal 0.25 m references; DSM mixed z_ref,216 samples verified

@@ -1,0 +1,3 @@
+# QA summary — 26 November 2026
+P3 final QA passed for all nine copies (no valid-value or mask mismatches). Three signed nDSM differences passed tolerance 0.0001 m. P4 consolidated had no errors; 24 points and 216 values matched at tolerance 0.0001 m. Three height-class and three negative diagnostic rasters, one hillshade, inferred AOI and comparison table produced.
+Inferred projected AOI area: 999223.4815 m². Internal coverage >99.7%; rectangle NoData ~35%. Negative nDSM retained; severity flags are diagnostics, not proven errors. Gate 3 geometry/pixel integrity passed; Gate 4 internal consistency passed, independent accuracy not tested. Initial pilot test, official boundary and independent rerun not verified.

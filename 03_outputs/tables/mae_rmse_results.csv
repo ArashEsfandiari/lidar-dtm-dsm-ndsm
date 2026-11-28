@@ -1,0 +1,37 @@
+﻿Raster_Type,Cell_Size_m,Scope,Classes,Reference,N,MAE_m,RMSE_m,Bias_m,Interpretation
+DTM,0.25,Primary,Ground,DTM_025cm,8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+DTM,0.5,Primary,Ground,DTM_025cm,8,0.005426,0.008765,-0.004744,Internal comparison; not independent accuracy
+DTM,1.0,Primary,Ground,DTM_025cm,8,0.008300,0.010022,0.003248,Internal comparison; not independent accuracy
+DTM,0.25,Ground,Ground,DTM_025cm,8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+DTM,0.5,Ground,Ground,DTM_025cm,8,0.005426,0.008765,-0.004744,Internal comparison; not independent accuracy
+DTM,1.0,Ground,Ground,DTM_025cm,8,0.008300,0.010022,0.003248,Internal comparison; not independent accuracy
+DTM,0.25,Building,Building,DTM_025cm,8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+DTM,0.5,Building,Building,DTM_025cm,8,0.029755,0.041245,-0.006270,Internal comparison; not independent accuracy
+DTM,1.0,Building,Building,DTM_025cm,8,0.027166,0.038889,-0.006476,Internal comparison; not independent accuracy
+DTM,0.25,Vegetation,Vegetation,DTM_025cm,8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+DTM,0.5,Vegetation,Vegetation,DTM_025cm,8,0.036315,0.045088,0.021275,Internal comparison; not independent accuracy
+DTM,1.0,Vegetation,Vegetation,DTM_025cm,8,0.094146,0.140264,0.038379,Internal comparison; not independent accuracy
+DSM,0.25,Primary,Ground;Building;Vegetation,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),24,0.009823,0.019967,0.009823,Internal comparison; not independent accuracy
+DSM,0.5,Primary,Ground;Building;Vegetation,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),24,0.542525,1.830974,0.542386,Internal comparison; not independent accuracy
+DSM,1.0,Primary,Ground;Building;Vegetation,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),24,0.949423,2.115447,0.948441,Internal comparison; not independent accuracy
+DSM,0.25,Ground,Ground,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,0.029468,0.034584,0.029468,Internal comparison; not independent accuracy
+DSM,0.5,Ground,Ground,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,0.031923,0.036532,0.031923,Internal comparison; not independent accuracy
+DSM,1.0,Ground,Ground,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,0.040735,0.046166,0.037790,Internal comparison; not independent accuracy
+DSM,0.25,Building,Building,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+DSM,0.5,Building,Building,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,0.023221,0.030622,0.022804,Internal comparison; not independent accuracy
+DSM,1.0,Building,Building,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,0.081350,0.118074,0.081350,Internal comparison; not independent accuracy
+DSM,0.25,Vegetation,Vegetation,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+DSM,0.5,Vegetation,Vegetation,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,1.572433,3.170982,1.572433,Internal comparison; not independent accuracy
+DSM,1.0,Vegetation,Vegetation,z_ref (Ground: DTM_025cm; Building/Vegetation: DSM_025cm),8,2.726183,3.661868,2.726183,Internal comparison; not independent accuracy
+nDSM,0.25,Primary,Building;Vegetation,nDSM_025cm,16,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+nDSM,0.5,Primary,Building;Vegetation,nDSM_025cm,16,0.810468,2.240223,0.790115,Internal comparison; not independent accuracy
+nDSM,1.0,Primary,Building;Vegetation,nDSM_025cm,16,1.390726,2.593087,1.387814,Internal comparison; not independent accuracy
+nDSM,0.25,Ground,Ground,nDSM_025cm,8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+nDSM,0.5,Ground,Ground,nDSM_025cm,8,0.009109,0.011297,0.007196,Internal comparison; not independent accuracy
+nDSM,1.0,Ground,Ground,nDSM_025cm,8,0.014233,0.018167,0.005073,Internal comparison; not independent accuracy
+nDSM,0.25,Building,Building,nDSM_025cm,8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+nDSM,0.5,Building,Building,nDSM_025cm,8,0.043229,0.052952,0.029074,Internal comparison; not independent accuracy
+nDSM,1.0,Building,Building,nDSM_025cm,8,0.093648,0.115973,0.087825,Internal comparison; not independent accuracy
+nDSM,0.25,Vegetation,Vegetation,nDSM_025cm,8,0.000000,0.000000,0.000000,Internal comparison; not independent accuracy
+nDSM,0.5,Vegetation,Vegetation,nDSM_025cm,8,1.577706,3.167711,1.551156,Internal comparison; not independent accuracy
+nDSM,1.0,Vegetation,Vegetation,nDSM_025cm,8,2.687804,3.665344,2.687804,Internal comparison; not independent accuracy

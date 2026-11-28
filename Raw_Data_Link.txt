@@ -1,0 +1,5 @@
+USGS 3DEP OR OLCMetro 2019 A19 — tile w2057n2776
+Source LAZ is included in the project under 00_raw/point_cloud/.
+USGS project validation report (source metadata):
+https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/metadata/OR_OLCMetro_2019_A19/OR_OLCMetro_2019/reports/USGS_OR_OLCMetro_2019_Summary_Report.pdf
+The exact original tile download URL was not verified; consult existing 01_metadata/citation.md and original download records. The XML is an S3 object listing, not tile metadata.

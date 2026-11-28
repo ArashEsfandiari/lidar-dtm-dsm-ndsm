@@ -22,3 +22,17 @@
 
 ## Notes
 - هرگونه اختلاف نسخه بین اعضا اینجا ثبت شود.
+  ## Amir — Workstation Environment
+
+- ArcGIS Pro: 3.5.0
+- 3D Analyst: Licensed (Yes)
+- Spatial Analyst: Licensed (Yes)
+- VS Code: Installed
+- Python: 3.13.0
+- QGIS: Not installed
+- CloudCompare: Not installed
+- PDAL: Not detected in PowerShell
+- GDAL CLI: Not detected in PowerShell
+- Git CLI: Not detected in PowerShell
+
+Note: ArcGIS Pro will be used for Amir's GIS and validation tasks where compatible with the group workflow.

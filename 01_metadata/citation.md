@@ -1,64 +1,24 @@
-﻿# Dataset Citation
+# Dataset citation — OR OLCMetro 2019 A19
 
-**Dataset name:**
-**Provider:** OpenTopography / USGS 3DEP / ...
-**Direct download link:**
-**Acquisition date:**
-**License / Terms of use:**
-**Citation (official):**
-**Accessed on:** 
+- Provider: USGS 3DEP / Oregon Lidar Consortium.
+- Dataset: OR OLCMetro 2019 (project identifier OR_OLCMetro_2019_A19).
+- Selected tile: w2057n2776; Portland, Oregon, USA.
+- Project-level acquisition range recorded in the earlier citation: 2020-05-08 to 2020-09-03; publication date recorded: 2022-12-16. These dates have not been independently confirmed for the selected tile. The project name is not proof of the acquisition year.
+- Source quality level: QL1 (reported); source specification: USGS Lidar Base Specification 1.3 (recorded).
+- Horizontal CRS: NAD83(2011) / Conus Albers, EPSG:6350; vertical reference: NAVD88 / GEOID12B, metre. The sidecar PRJ conflicts with embedded WKT; see header QA.
+- Target horizontal CRS used in this project: EPSG:26910, UTM zone 10N (not zone 15N). Exact geographic transformation and target vertical CRS encoding were not independently confirmed.
+- Source data: compressed LAS 1.4 (LAZ); recorded count 9,528,105 points. Nominal all-return density 9.528 points/m² is not the official pulse density.
+- Source terms recorded in the prior citation: public domain (USGS 3DEP); consult the provider's metadata for applicable terms.
 
-**Subset AOI (WGS84):**
-- minX:  ...  minY:  ...
-- maxX:  ...  maxY:  ...
+## Access
 
-**Notes:**
-# Dataset Citation
+- [USGS point-cloud project directory](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/OR_OLCMetro_2019_A19/OR_OLCMetro_2019)
+- [Source DEM listing](https://prd-tnm.s3.amazonaws.com/index.html?prefix=StagedProducts/Elevation/OPR/Projects/OR_OLCMetro_2019_A19/OR_OLCMetro_2019)
+- [Metadata listing](https://prd-tnm.s3.amazonaws.com/index.html?prefix=StagedProducts/Elevation/metadata/OR_OLCMetro_2019_A19/OR_OLCMetro_2019)
+- [Project summary report](https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/metadata/OR_OLCMetro_2019_A19/OR_OLCMetro_2019/reports/USGS_OR_OLCMetro_2019_Summary_Report.pdf)
 
-**Dataset name:** OR OLCMetro 2019 (Oregon Lidar Consortium Portland Metro 2019)
-**Project Code:** OR_OLCMetro_2019_A19
-**Provider:** USGS 3DEP / Oregon Lidar Consortium (OLC)
-**Direct download link (Point Cloud - LAZ):** 
-https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/OR_OLCMetro_2019_A19/OR_OLCMetro_2019
-**Source DEMs link:** 
-https://prd-tnm.s3.amazonaws.com/index.html?prefix=StagedProducts/Elevation/OPR/Projects/OR_OLCMetro_2019_A19/OR_OLCMetro_2019
-**Metadata link:** 
-https://prd-tnm.s3.amazonaws.com/index.html?prefix=StagedProducts/Elevation/metadata/OR_OLCMetro_2019_A19/OR_OLCMetro_2019
+The exact original tile download URL remains unverified. Project-level links are retained from the existing records. A local copy of the LAZ is required for processing; GitHub does not host it.
 
-**Acquisition date:** 2020/05/08 – 2020/09/03
-**Publication date:** 2022/12/16
-**License / Terms of use:** Public Domain (USGS 3DEP)
-**Citation (official):** 
-U.S. Geological Survey (USGS). (2022). *OR OLCMetro 2019* [LiDAR Point Cloud Data]. USGS 3DEP. Retrieved from https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/OR_OLCMetro_2019_A19/OR_OLCMetro_2019
-**Accessed on:** 2026-11-01
+Suggested citation: U.S. Geological Survey (USGS). (2022, as recorded). *OR OLCMetro 2019* [LiDAR point cloud data]. USGS 3DEP. Tile w2057n2776. See project directory above.
 
-**Subset AOI (WGS84):**
-- minX:  ...  minY:  ...
-- maxX:  ...  maxY:  ...
-*(این بخش پس از انتخاب دقیق subset تکمیل می‌شود)*
-
-**Subset AOI (Project CRS, EPSG:6350):**
-- XMIN:  ...  YMIN:  ...
-- XMAX:  ...  YMAX:  ...
-*(این بخش پس از انتخاب دقیق subset تکمیل می‌شود)*
-
-**Technical Specifications:**
-- **CRS (Horizontal):** NAD83(2011) / Conus Albers (EPSG:6350)
-- **Vertical Datum:** NAVD88 (GEOID12B)
-- **Units:** Meters
-- **Data Type:** LiDAR Point Cloud (LAS/LAZ)
-- **Acquisition Quality Level (QL):** QL 1
-- **Specification:** USGS Lidar Base Specification 1.3
-- **Sensor Type:** Linear-mode LiDAR
-- **Nominal Pulse Spacing (NPS):** ~0.35 m (equivalent to ~8 pulses/m²)
-- **File Format:** LAZ (compressed LAS 1.4)
-- **Additional Identifiers:** 
-  - Dataset ID: 2227
-  - Work Unit IDs: 176041, 176044
-  - Other IDs: 5703, 356449.2764808612, 4002840720.0141506
-
-**Notes:**
-- دیتاست از نوع QL1 است که بالاترین کیفیت داده‌های LiDAR در برنامه 3DEP محسوب می‌شود.
-- تراکم اسمی ۸ پالس بر متر مربع، الزام Cell Size = 0.25 m را طبق درخت تصمیم SOP برآورده می‌کند.
-- CRS بومی Albers Equal Area Conic (EPSG:6350) متریک است و نیاز به تبدیل به UTM 15N (EPSG:26915) در PDAL دارد.
-- Datum عمودی NAVD88 است که برای محاسبات nDSM مناسب است.
+Evidence: [source header QA](../07_logs/qa_reports/P1_source_header_QA_20261126_233450_139780.json), [grid definition](grid_definition_v3.txt). Historical citation content remains in Git history. QL1 is not the highest possible USGS quality level and does not certify a 0.25 m derived DEM.

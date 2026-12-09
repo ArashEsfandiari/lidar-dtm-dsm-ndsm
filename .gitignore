@@ -49,3 +49,17 @@ P4-ArcGis/
 *.vat.*
 *.sr.lock
 *.aux.xml
+
+# Local delivery archives and generated GIS caches (new files only)
+/*.zip
+/*.tmp
+/qa17.qgz
+/P4_LiDAR/Index/
+/P4_LiDAR/GpMessages/
+/07_logs/atena_import.log
+*.lasx
+*.slpk
+*.qgd
+
+# Preserve source metadata and small reproducibility records
+!00_raw/source_metadata/*.xml
